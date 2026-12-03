@@ -1,0 +1,115 @@
+09:57:46 start sd4v_lrnB_b33s00_pitchk (cap 3, floor 6144 MB, pid 573150)
+09:58:00 start sd4v_b33s12 (cap 3, floor 6144 MB, pid 573227)
+10:01:25 start sd4v_lrng_b33s12 (cap 3, floor 6144 MB, pid 573643)
+10:01:35 done sd4v_b33s12 rc 0
+10:04:49 start sd4v_b33s13 (cap 3, floor 6144 MB, pid 573997)
+10:05:00 done sd4v_lrnB_b33s00_pitchk rc 0
+10:08:14 start sd4v_lrng_b33s13 (cap 3, floor 6144 MB, pid 574459)
+10:08:24 done sd4v_lrng_b33s12 rc 0
+10:08:24 done sd4v_b33s13 rc 0
+10:09:00 start sd4v_b33s14 (cap 3, floor 6144 MB, pid 574745)
+10:12:24 start sd4v_lrng_b33s14 (cap 3, floor 6144 MB, pid 575132)
+10:12:35 done sd4v_b33s14 rc 0
+10:16:21 start sd4v_b33s15 (cap 3, floor 6144 MB, pid 575725)
+10:16:31 done sd4v_lrng_b33s13 rc 0
+10:16:31 done sd4v_lrng_b33s14 rc 0
+11:07:52 start sd4v_lrng_b33s15 (cap 3, floor 6144 MB, pid 581635)
+11:08:02 done sd4v_b33s15 rc 0
+11:13:54 start sd4v_b33s16 (cap 3, floor 6144 MB, pid 582133)
+11:14:05 done sd4v_lrng_b33s15 rc 0
+11:14:09 start sd4v_lrng_b33s16 (cap 3, floor 6144 MB, pid 582224)
+11:17:33 start sd4v_b33s17 (cap 3, floor 6144 MB, pid 582528)
+11:17:43 done sd4v_b33s16 rc 0
+11:35:45 start sd4v_lrng_b33s17 (cap 3, floor 6144 MB, pid 584212)
+11:35:55 done sd4v_lrng_b33s16 rc 0
+11:35:55 done sd4v_b33s17 rc 0
+11:39:09 start sd4v_b33s18 (cap 3, floor 6144 MB, pid 584532)
+11:39:19 done sd4v_lrng_b33s17 rc 0
+11:39:55 start sd4v_lrng_b33s18 (cap 3, floor 6144 MB, pid 584662)
+11:43:20 start sd4v_b33s19 (cap 3, floor 6144 MB, pid 584964)
+11:43:30 done sd4v_b33s18 rc 0
+11:46:44 start sd4v_lrng_b33s19 (cap 3, floor 6144 MB, pid 585235)
+11:46:55 done sd4v_lrng_b33s18 rc 0
+11:46:55 done sd4v_b33s19 rc 0
+11:50:09 start sd4v_b33s20 (cap 3, floor 6144 MB, pid 585561)
+11:50:55 start sd4v_lrng_b33s20 (cap 3, floor 6144 MB, pid 585679)
+11:51:48 done sd4v_lrng_b33s19 rc 0
+11:53:58 start sd4v_b33s21 (cap 3, floor 6144 MB, pid 585991)
+11:54:09 done sd4v_b33s20 rc 0
+11:57:23 start sd4v_lrng_b33s21 (cap 3, floor 6144 MB, pid 586304)
+11:57:33 done sd4v_lrng_b33s20 rc 0
+11:57:33 done sd4v_b33s21 rc 0
+12:05:21 start sd4v_b33s22 (cap 3, floor 6144 MB, pid 587286)
+12:05:32 done sd4v_lrng_b33s21 rc 0
+12:57:31 start sd4v_lrng_b33s22 (cap 3, floor 6144 MB, pid 592494)
+12:57:42 done sd4v_b33s22 rc 0
+12:57:46 start sd4v_b33s23 (cap 3, floor 6144 MB, pid 592562)
+13:01:10 start sd4v_lrng_b33s23 (cap 3, floor 6144 MB, pid 592817)
+13:01:21 done sd4v_b33s23 rc 0
+13:04:35 start sd4v_b33s24 (cap 3, floor 6144 MB, pid 593087)
+13:04:46 done sd4v_lrng_b33s22 rc 0
+13:16:27 start sd4v_lrng_b33s24 (cap 3, floor 6144 MB, pid 594983)
+13:16:37 done sd4v_lrng_b33s23 rc 0
+13:16:37 done sd4v_b33s24 rc 0
+13:16:41 start sd4v_b33s25 (cap 3, floor 6144 MB, pid 595044)
+13:20:06 start sd4v_lrng_b33s25 (cap 3, floor 6144 MB, pid 595282)
+13:20:16 done sd4v_b33s25 rc 0
+13:23:31 start sd4v_b33s26 (cap 3, floor 6144 MB, pid 595575)
+13:23:41 done sd4v_lrng_b33s24 rc 0
+13:26:55 start sd4v_lrng_b33s26 (cap 3, floor 6144 MB, pid 595863)
+13:27:05 done sd4v_lrng_b33s25 rc 0
+13:27:05 done sd4v_b33s26 rc 0
+13:30:20 start sd4v_b33s27 (cap 4, floor 6144 MB, pid 596171)
+13:31:06 start sd4v_lrng_b33s27 (cap 3, floor 6144 MB, pid 596251)
+13:31:16 done sd4v_lrng_b33s26 rc 0
+13:34:31 start sd4v_b33s28 (cap 3, floor 6144 MB, pid 596564)
+13:34:41 done sd4v_b33s27 rc 0
+13:37:56 start sd4v_lrng_b33s28 (cap 3, floor 6144 MB, pid 596830)
+13:38:06 done sd4v_lrng_b33s27 rc 0
+13:38:06 done sd4v_b33s28 rc 0
+13:41:22 start sd4v_b33s29 (cap 3, floor 6144 MB, pid 597130)
+13:45:18 start sd4v_lrng_b33s29 (cap 4, floor 6144 MB, pid 597490)
+13:45:28 done sd4v_lrng_b33s28 rc 0
+13:45:28 done sd4v_b33s29 rc 0
+13:45:33 start sd4v_f0_b33s00 (cap 3, floor 6144 MB, pid 597563)
+13:48:57 start sd4v_fv_b33s00 (cap 3, floor 6144 MB, pid 597870)
+13:49:08 done sd4v_f0_b33s00 rc 0
+13:52:22 start sd4v_f0_b33s01 (cap 3, floor 6144 MB, pid 598161)
+13:52:32 done sd4v_lrng_b33s29 rc 0
+13:54:11 start sd4v_fv_b33s01 (cap 3, floor 6144 MB, pid 598311)
+13:54:21 done sd4v_fv_b33s00 rc 0
+13:54:21 done sd4v_f0_b33s01 rc 0
+13:57:36 start sd4v_f0_b33s02 (cap 3, floor 6144 MB, pid 598637)
+14:01:01 start sd4v_fv_b33s02 (cap 3, floor 6144 MB, pid 598927)
+14:01:11 done sd4v_fv_b33s01 rc 0
+14:01:11 done sd4v_f0_b33s02 rc 0
+14:04:26 start sd4v_f0_b33s03 (cap 3, floor 6144 MB, pid 599240)
+14:07:51 start sd4v_fv_b33s03 (cap 3, floor 6144 MB, pid 599537)
+14:08:01 done sd4v_fv_b33s02 rc 0
+14:08:01 done sd4v_f0_b33s03 rc 0
+14:11:16 start sd4v_f0_b33s04 (cap 3, floor 6144 MB, pid 599832)
+14:14:40 start sd4v_fv_b33s04 (cap 3, floor 6144 MB, pid 600084)
+14:14:51 done sd4v_fv_b33s03 rc 0
+14:14:51 done sd4v_f0_b33s04 rc 0
+14:27:03 start sd4v_f0_b33s05 (cap 3, floor 6144 MB, pid 601030)
+14:27:13 done sd4v_fv_b33s04 rc 0
+14:27:17 start sd4v_fv_b33s05 (cap 3, floor 6144 MB, pid 601082)
+14:30:42 start sd4v_f0_b33s06 (cap 3, floor 6144 MB, pid 601408)
+14:30:52 done sd4v_f0_b33s05 rc 0
+14:34:06 start sd4v_fv_b33s06 (cap 3, floor 6144 MB, pid 601702)
+14:34:17 done sd4v_fv_b33s05 rc 0
+14:34:17 done sd4v_f0_b33s06 rc 0
+14:37:31 start sd4v_f0_b33s07 (cap 3, floor 6144 MB, pid 602042)
+14:40:24 start sd4v_fv_b33s07 (cap 3, floor 6144 MB, pid 602290)
+14:40:34 done sd4v_fv_b33s06 rc 0
+14:40:34 done sd4v_f0_b33s07 rc 0
+14:40:38 start sd4v_f0_b33s08 (cap 3, floor 6144 MB, pid 602352)
+14:44:03 start sd4v_fv_b33s08 (cap 3, floor 6144 MB, pid 602668)
+14:44:13 done sd4v_f0_b33s08 rc 0
+14:47:28 start sd4v_f0_b33s09 (cap 3, floor 6144 MB, pid 602989)
+14:47:40 done sd4v_fv_b33s07 rc 0
+14:50:30 start sd4v_fv_b33s09 (cap 3, floor 6144 MB, pid 603262)
+14:55:51 done sd4v_fv_b33s09 rc 0
+14:55:51 done sd4v_fv_b33s08 rc 0
+14:55:51 done sd4v_f0_b33s09 rc 0
+14:55:51 queue runs/b33_queue_pit.json finished

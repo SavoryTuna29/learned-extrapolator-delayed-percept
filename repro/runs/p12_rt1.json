@@ -1,0 +1,103 @@
+{
+ "hiding.b23": {
+  "per_seed": [
+   0.021,
+   0.061,
+   0.053,
+   0.009,
+   0.064,
+   -0.217,
+   0.062,
+   0.03,
+   -0.002,
+   0.038
+  ],
+  "drifted_control_seed": "_b23s5",
+  "control_s_sd_that_seed": 0.48,
+  "without_it": {
+   "mean": 0.0374,
+   "ci": [
+    0.0221,
+    0.0518
+   ],
+   "pos": 8,
+   "n": 9
+  },
+  "mde80": 0.074,
+  "sd_paired": 0.0835,
+  "control_cell_without_it": 0.224
+ },
+ "hiding.b19": {
+  "mean": 0.0372,
+  "ci": [
+   0.0294,
+   0.0451
+  ],
+  "pos": 10,
+  "n": 10,
+  "lrng_gene_sd": 0.258,
+  "sd4v_gene_sd": 0.221
+ },
+ "coupling.b23": {
+  "observed_corr": -0.789,
+  "null_corr_if_independent": -0.791,
+  "implied_corr_s0_se": 0.102,
+  "old_share": 0.108,
+  "rows": 231
+ },
+ "lr_trend": {
+  "b19_lrn": {
+   "q3": 0.0682,
+   "q4": 0.0705,
+   "rising": 8,
+   "n": 10
+  },
+  "b19_lrng": {
+   "q3": 0.0792,
+   "q4": 0.087,
+   "rising": 10,
+   "n": 10
+  },
+  "b23_lrng": {
+   "q3": 0.0813,
+   "q4": 0.0862,
+   "rising": 9,
+   "n": 10
+  }
+ },
+ "run_steps.b19": {
+  "sd4v": [
+   6893,
+   7856
+  ],
+  "sd4v_lrn": [
+   8148,
+   9740
+  ],
+  "sd4v_lrng": [
+   8316,
+   9971
+  ],
+  "sd4v_lrnfix": [
+   8716,
+   10298
+  ],
+  "sd4v_fv": [
+   8475,
+   10338
+  ],
+  "sd4v_f0": [
+   4271,
+   5025
+  ]
+ },
+ "lrn_minus_fv": {
+  "mean": 0.0102,
+  "ci": [
+   0.0072,
+   0.0136
+  ],
+  "n": 10
+ },
+ "spread_cut_share": 0.435
+}

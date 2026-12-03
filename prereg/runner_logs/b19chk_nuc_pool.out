@@ -1,0 +1,4 @@
+06:36:12 remote pool start: 1 jobs 
+06:36:13 start sd4v_b19s8_nucchk cpu on nucbox (free 10.6 GB) commit a0a760d2  threads=1
+06:39:34 done sd4v_b19s8_nucchk on nucbox 3.4 min
+06:39:44 ACCOUNT submitted 1 | completed 1 {'nucbox': 1} | failed 0 | missing 0

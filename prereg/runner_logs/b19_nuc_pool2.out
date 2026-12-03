@@ -1,0 +1,19 @@
+06:40:55 remote pool start: 7 jobs 
+06:40:58 checkout sync nucbox 9d81878e want 9d81878e OK
+06:40:58 start sd4v_f0_b19s8 cpu on nucbox (free 10.6 GB) commit 9d81878e  threads=1
+06:42:31 checkout sync nucbox 6cc45163 want 6cc45163 OK
+06:42:31 start sd4v_b19s9 cpu on nucbox (free 10.3 GB) commit 6cc45163  threads=1
+06:43:13 done sd4v_f0_b19s8 on nucbox 2.2 min
+06:44:04 start sd4v_lrn_b19s9 cpu on nucbox (free 10.2 GB) commit 6cc45163  threads=1
+06:45:37 checkout sync nucbox 62fdf7dc want 62fdf7dc OK
+06:45:37 start sd4v_lrng_b19s9 cpu on nucbox (free 9.9 GB) commit 62fdf7dc  threads=1
+06:47:09 start sd4v_lrnfix_b19s9 cpu on nucbox (free 9.5 GB) commit 62fdf7dc  threads=1
+06:47:41 done sd4v_b19s9 on nucbox 5.2 min
+06:48:43 start sd4v_fv_b19s9 cpu on nucbox (free 9.5 GB) commit 62fdf7dc  threads=1
+06:56:20 done sd4v_lrn_b19s9 on nucbox 12.3 min
+06:56:21 start sd4v_f0_b19s9 cpu on nucbox (free 9.5 GB) commit 62fdf7dc  threads=1
+06:57:44 done sd4v_lrng_b19s9 on nucbox 12.1 min
+06:59:06 done sd4v_f0_b19s9 on nucbox 2.7 min
+06:59:28 done sd4v_lrnfix_b19s9 on nucbox 12.3 min
+07:01:59 done sd4v_fv_b19s9 on nucbox 13.3 min
+07:02:09 ACCOUNT submitted 7 | completed 7 {'nucbox': 7} | failed 0 | missing 0

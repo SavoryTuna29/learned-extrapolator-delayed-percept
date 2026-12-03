@@ -1,0 +1,812 @@
+[
+ {
+  "out": "sd8v_b32s0",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s0",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s0",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s0",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s0",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s0",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s1",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s1",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s1",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s1",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s1",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s1",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s2",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s2",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s2",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s2",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s2",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s2",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s3",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s3",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s3",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s3",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s3",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s3",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s4",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s4",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s4",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s4",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s4",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s4",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s5",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s5",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s5",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s5",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s5",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s5",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s6",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s6",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s6",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s6",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s6",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s6",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s7",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s7",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s7",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s7",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s7",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s7",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s8",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s8",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s8",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s8",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s8",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s8",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_b32s9",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b32s9",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrng_b32s9",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrng",
+   "--tag",
+   "_b32s9",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ },
+ {
+  "out": "sd8v_lrn_b32s9",
+  "script": "j2b11.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "hosts": [
+   "nucbox"
+  ],
+  "args": [
+   "--arm",
+   "sd8v_lrn",
+   "--tag",
+   "_b32s9",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ]
+ }
+]

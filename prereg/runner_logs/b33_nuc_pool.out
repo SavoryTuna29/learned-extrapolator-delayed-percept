@@ -1,0 +1,140 @@
+10:05:03 remote pool start: 65 jobs 
+10:05:06 checkout sync nucbox 4f7f927b want 4f7f927b OK
+10:05:06 start sd4v_lrn_b19s7_nucchk cpu on nucbox (free 10.6 GB) commit 4f7f927b  threads=1
+10:06:39 checkout sync nucbox c5df08bd want c5df08bd OK
+10:06:39 start sd4v_b33s00 cpu on nucbox (free 10.2 GB) commit c5df08bd  threads=1
+10:08:10 start sd4v_lrng_b33s00 cpu on nucbox (free 9.9 GB) commit c5df08bd  threads=1
+10:09:42 start sd4v_b33s01 cpu on nucbox (free 9.5 GB) commit c5df08bd  threads=1
+10:12:25 done sd4v_b33s00 on nucbox 5.8 min
+10:12:26 start sd4v_lrng_b33s01 cpu on nucbox (free 9.5 GB) commit c5df08bd  threads=1
+10:14:39 done sd4v_lrn_b19s7_nucchk on nucbox 9.6 min
+10:14:40 start sd4v_b33s02 cpu on nucbox (free 9.7 GB) commit c5df08bd  threads=1
+10:15:53 done sd4v_b33s01 on nucbox 6.2 min
+10:16:14 start sd4v_lrng_b33s02 cpu on nucbox (free 9.6 GB) commit c5df08bd  threads=1
+10:19:07 done sd4v_lrng_b33s00 on nucbox 11.0 min
+10:19:09 start sd4v_b33s03 cpu on nucbox (free 9.5 GB) commit c5df08bd  threads=1
+10:22:54 done sd4v_b33s02 on nucbox 8.2 min
+10:22:55 start sd4v_lrng_b33s03 cpu on nucbox (free 9.5 GB) commit c5df08bd  threads=1
+10:23:37 done sd4v_lrng_b33s01 on nucbox 11.2 min
+10:24:28 start sd4v_b33s04 cpu on nucbox (free 9.4 GB) commit c5df08bd  threads=1
+10:25:31 done sd4v_b33s03 on nucbox 6.4 min
+10:26:05 checkout sync nucbox f4d0eba3 want f4d0eba3 OK
+10:26:05 start sd4v_lrng_b33s04 cpu on nucbox (free 9.5 GB) commit f4d0eba3  threads=1
+10:30:20 done sd4v_lrng_b33s02 on nucbox 14.1 min
+10:30:21 start sd4v_b33s05 cpu on nucbox (free 9.6 GB) commit f4d0eba3  threads=1
+10:30:43 done sd4v_b33s04 on nucbox 6.2 min
+10:31:57 checkout sync nucbox f11eff94 want f11eff94 OK
+10:31:57 start sd4v_lrng_b33s05 cpu on nucbox (free 9.6 GB) commit f11eff94  threads=1
+10:35:00 done sd4v_lrng_b33s03 on nucbox 12.1 min
+10:35:02 start sd4v_b33s06 cpu on nucbox (free 9.5 GB) commit f11eff94  threads=1
+10:37:05 done sd4v_b33s05 on nucbox 6.7 min
+10:37:07 start sd4v_lrng_b33s06 cpu on nucbox (free 9.5 GB) commit f11eff94  threads=1
+10:39:00 done sd4v_lrng_b33s04 on nucbox 12.9 min
+10:39:01 start sd4v_b33s07 cpu on nucbox (free 9.4 GB) commit f11eff94  threads=1
+10:41:45 done sd4v_b33s06 on nucbox 6.7 min
+10:41:48 checkout sync nucbox 08e426e9 want 08e426e9 OK
+10:41:48 start sd4v_lrng_b33s07 cpu on nucbox (free 9.4 GB) commit 08e426e9  threads=1
+10:44:20 done sd4v_lrng_b33s05 on nucbox 12.4 min
+10:44:21 start sd4v_b33s08 cpu on nucbox (free 9.7 GB) commit 08e426e9  threads=1
+10:46:04 done sd4v_b33s07 on nucbox 7.0 min
+10:46:05 start sd4v_lrng_b33s08 cpu on nucbox (free 9.6 GB) commit 08e426e9  threads=1
+10:48:08 done sd4v_lrng_b33s06 on nucbox 11.0 min
+10:48:12 checkout sync nucbox 5879dda0 want 5879dda0 OK
+10:48:12 start sd4v_b33s09 cpu on nucbox (free 9.5 GB) commit 5879dda0  threads=1
+10:51:35 done sd4v_b33s08 on nucbox 7.2 min
+10:51:36 start sd4v_lrng_b33s09 cpu on nucbox (free 9.5 GB) commit 5879dda0  threads=1
+10:54:10 done sd4v_b33s09 on nucbox 6.0 min
+10:54:11 start sd4v_b33s10 cpu on nucbox (free 9.5 GB) commit 5879dda0  threads=1
+10:54:43 done sd4v_lrng_b33s07 on nucbox 12.9 min
+10:55:44 start sd4v_lrng_b33s10 cpu on nucbox (free 9.5 GB) commit 5879dda0  threads=1
+10:59:48 done sd4v_lrng_b33s08 on nucbox 13.7 min
+10:59:49 start sd4v_b33s11 cpu on nucbox (free 9.7 GB) commit 5879dda0  threads=1
+11:00:52 done sd4v_b33s10 on nucbox 6.7 min
+11:01:23 start sd4v_lrng_b33s11 cpu on nucbox (free 9.6 GB) commit 5879dda0  threads=1
+11:05:07 done sd4v_lrng_b33s09 on nucbox 13.5 min
+11:05:08 start sd4v_lrn_b33s00 cpu on nucbox (free 9.5 GB) commit 5879dda0  threads=1
+11:06:21 done sd4v_b33s11 on nucbox 6.5 min
+11:06:44 checkout sync nucbox 25d6bb2b want 25d6bb2b OK
+11:06:44 start sd4v_lrnB_b33s00 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+11:08:27 done sd4v_lrng_b33s10 on nucbox 12.7 min
+11:08:28 start sd4v_lrnull_b33s00 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:11:42 done sd4v_lrnull_b33s00 on nucbox 3.2 min
+11:11:43 start sd4v_m01_b33s00 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:13:36 done sd4v_lrng_b33s11 on nucbox 12.2 min
+11:13:37 start sd4v_lrn_b33s01 cpu on nucbox (free 9.7 GB) commit 25d6bb2b  threads=1
+11:15:10 done sd4v_m01_b33s00 on nucbox 3.4 min
+11:15:11 start sd4v_lrnB_b33s01 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+11:18:35 done sd4v_lrnB_b33s00 on nucbox 11.8 min
+11:18:36 start sd4v_lrnull_b33s01 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+11:19:18 done sd4v_lrn_b33s00 on nucbox 14.2 min
+11:20:10 start sd4v_m01_b33s01 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:21:22 done sd4v_lrnull_b33s01 on nucbox 2.8 min
+11:21:44 start sd4v_lrn_b33s02 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:23:16 done sd4v_m01_b33s01 on nucbox 3.1 min
+11:23:17 start sd4v_lrnB_b33s02 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:25:30 done sd4v_lrn_b33s01 on nucbox 11.9 min
+11:25:31 start sd4v_lrnull_b33s02 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:26:13 done sd4v_lrnB_b33s01 on nucbox 11.0 min
+11:27:07 start sd4v_m01_b33s02 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+11:29:00 done sd4v_lrnull_b33s02 on nucbox 3.5 min
+11:29:02 start sd4v_lrn_b33s03 cpu on nucbox (free 9.7 GB) commit 25d6bb2b  threads=1
+11:30:54 done sd4v_m01_b33s02 on nucbox 3.8 min
+11:30:55 start sd4v_lrnB_b33s03 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+11:34:19 done sd4v_lrn_b33s02 on nucbox 12.6 min
+11:34:20 start sd4v_lrnull_b33s03 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+11:34:32 done sd4v_lrnB_b33s02 on nucbox 11.3 min
+11:35:54 start sd4v_m01_b33s03 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:37:37 done sd4v_lrnull_b33s03 on nucbox 3.3 min
+11:37:38 start sd4v_lrn_b33s04 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:39:20 done sd4v_m01_b33s03 on nucbox 3.4 min
+11:39:22 start sd4v_lrnB_b33s04 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:41:55 done sd4v_lrnB_b33s03 on nucbox 11.0 min
+11:41:56 start sd4v_lrnull_b33s04 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:42:08 done sd4v_lrn_b33s03 on nucbox 13.1 min
+11:43:30 start sd4v_m01_b33s04 cpu on nucbox (free 9.7 GB) commit 25d6bb2b  threads=1
+11:44:52 done sd4v_lrnull_b33s04 on nucbox 2.9 min
+11:45:03 start sd4v_lrn_b33s05 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+11:47:06 done sd4v_m01_b33s04 on nucbox 3.6 min
+11:47:07 start sd4v_lrnB_b33s05 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+11:51:02 done sd4v_lrn_b33s04 on nucbox 13.4 min
+11:51:03 start sd4v_lrnull_b33s05 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+11:51:15 done sd4v_lrnB_b33s04 on nucbox 11.9 min
+11:52:37 start sd4v_m01_b33s05 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:53:49 done sd4v_lrnull_b33s05 on nucbox 2.8 min
+11:54:11 start sd4v_lrn_b33s06 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+11:57:44 done sd4v_lrn_b33s05 on nucbox 12.7 min
+11:57:46 done sd4v_lrnB_b33s05 on nucbox 10.6 min
+11:57:46 start sd4v_lrnB_b33s06 cpu on nucbox (free 9.8 GB) commit 25d6bb2b  threads=1
+11:59:18 start sd4v_lrnull_b33s06 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+12:00:41 done sd4v_m01_b33s05 on nucbox 8.1 min
+12:00:52 start sd4v_m01_b33s06 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+12:02:15 done sd4v_lrnull_b33s06 on nucbox 2.9 min
+12:02:26 start sd4v_lrn_b33s07 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+12:07:51 done sd4v_m01_b33s06 on nucbox 7.0 min
+12:07:52 start sd4v_lrnB_b33s07 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+12:08:25 done sd4v_lrn_b33s06 on nucbox 14.2 min
+12:09:27 done sd4v_lrnB_b33s06 on nucbox 11.7 min
+12:09:28 start sd4v_lrnull_b33s07 cpu on nucbox (free 9.8 GB) commit 25d6bb2b  threads=1
+12:10:59 start sd4v_m01_b33s07 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+12:12:56 done sd4v_lrnull_b33s07 on nucbox 3.5 min
+12:12:57 start sd4v_lrn_b33s08 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+12:14:20 done sd4v_m01_b33s07 on nucbox 3.3 min
+12:14:32 start sd4v_lrnB_b33s08 cpu on nucbox (free 9.6 GB) commit 25d6bb2b  threads=1
+12:15:34 done sd4v_lrn_b33s07 on nucbox 13.1 min
+12:16:05 start sd4v_lrnull_b33s08 cpu on nucbox (free 9.5 GB) commit 25d6bb2b  threads=1
+12:17:28 done sd4v_lrnB_b33s07 on nucbox 9.6 min
+12:17:42 start sd4v_m01_b33s08 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+12:19:14 done sd4v_lrnull_b33s08 on nucbox 3.1 min
+12:19:15 start sd4v_lrn_b33s09 cpu on nucbox (free 9.4 GB) commit 25d6bb2b  threads=1
+12:25:52 done sd4v_lrn_b33s08 on nucbox 12.9 min
+12:25:56 checkout sync nucbox 544f1ee6 want 544f1ee6 OK
+12:25:56 start sd4v_lrnB_b33s09 cpu on nucbox (free 9.4 GB) commit 544f1ee6  threads=1
+12:26:28 done sd4v_m01_b33s08 on nucbox 8.8 min
+12:27:20 done sd4v_lrnB_b33s08 on nucbox 12.8 min
+12:27:31 start sd4v_lrnull_b33s09 cpu on nucbox (free 9.8 GB) commit 544f1ee6  threads=1
+12:29:03 start sd4v_m01_b33s09 cpu on nucbox (free 9.7 GB) commit 544f1ee6  threads=1
+12:30:05 done sd4v_lrnull_b33s09 on nucbox 2.6 min
+12:31:58 done sd4v_lrn_b33s09 on nucbox 12.7 min
+12:34:10 done sd4v_lrnB_b33s09 on nucbox 8.2 min
+12:35:05 done sd4v_m01_b33s09 on nucbox 6.0 min
+12:35:15 ACCOUNT submitted 65 | completed 65 {'nucbox': 65} | failed 0 | missing 0

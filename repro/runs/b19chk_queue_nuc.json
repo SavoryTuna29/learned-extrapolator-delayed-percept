@@ -1,0 +1,29 @@
+[
+{
+"out": "sd4v_b19s8_nucchk",
+"script": "j2b9.py",
+"kind": "cpu",
+"ram": 2.6,
+"hosts": [
+"nucbox"
+],
+"args": [
+"--arm",
+"sd4v",
+"--tag",
+"_b19s8",
+"--worlds",
+"1",
+"--cost-h",
+"1",
+"--diag",
+"1",
+"--no-end-dump",
+"1",
+"--gens",
+"100",
+"--steps",
+"40000"
+]
+}
+]
