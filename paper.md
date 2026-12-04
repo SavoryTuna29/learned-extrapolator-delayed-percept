@@ -2,24 +2,34 @@
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, data and code)
-**Version:** 2, 2026-12-03. Version 1 (published 2026-12-03) was draft 4. Version 2 adds batch 40 (§6.1): the bite
-teacher at delay 8, and the bite teacher's hiding test at delay 4. Every prediction missed. No version 1 result
-changed. Updated for version 2: the title (now limited to the 4-step delay), the provenance box, the abstract's
-batch 33 paragraph and its Reading bullets, §2 (model and arm table), §5's last bullet, §6's last bullet, the new
-§6.1, §7, §9 and the README. Post hoc numbers added after the version 2 red-team pass carry the prefix V. The
-red-team pass on the changed sections and the responses are in `reviews/redteam_v2_*`.
+**Version:** 3, 2026-12-03.
+- **Version 1** (published 2026-12-03) was draft 4.
+- **Version 2** added batch 40 (§6.1): the bite teacher at delay 8 and the bite teacher's hiding test at delay 4.
+  Every prediction missed. Its red-team pass is in `reviews/redteam_v2_*`.
+- **Version 3** adds batch 45 (§6.2), closing the two gaps version 2 named: compensation with the bite teacher (now
+  shown), and the heavy tail of effective s among old agents (now characterised). No earlier result changed.
+- **Changed for version 3:**
+  - the provenance box (batch 45's freeze and deviation; label prefix M);
+  - the abstract's Reading;
+  - §6's last bullet and the new §6.2;
+  - §7 (the privileged-teacher bullet and the compensation-statistic bullet; the "Not done" bullet is removed);
+  - §9 (j2b14, b45_score);
+  - the README batch list;
+  - `reviews/redteam_v3_*` (the red-team pass on the changed sections, and responses);
+  - post hoc numbers added after that pass carry the prefix Z.
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
-> - **Five pre-registered batches,** each frozen and hashed before any of its scored runs:
+> - **Six pre-registered batches,** each frozen and hashed before any of its scored runs:
 >   - batch 19: the main test, with a privileged teacher;
 >   - batch 23: individual compensation and population-level hiding, at delay 4;
 >   - batch 32: the same at delay 8;
 >   - batch 33: a learner taught only by what it bites, a neutral-lr control, a low-mutation gene, and a powered
 >     hiding test;
->   - batch 40 (version 2): the bite teacher at delay 8, and a genetic + bite-learning arm at delay 4.
+>   - batch 40 (version 2): the bite teacher at delay 8, and a genetic + bite-learning arm at delay 4;
+>   - batch 45 (version 3): compensation with the bite teacher, and the heavy tail of effective s.
 > - **A registered manipulation check** (`repro/mancheck.py`) gated every batch.
 > - **Freeze commits** (authors' research repository, not public; PIT clock, 2026-12-03): batch 19 d234290
->   (04:12:10), batch 23 6d8e301 (07:06:16), batch 32 da0e9e6 (09:14:22), batch 33 0e2a2cd (09:37:18), batch 40 1113497 (15:05:15). The first run of each batch follows its
+>   (04:12:10), batch 23 6d8e301 (07:06:16), batch 32 da0e9e6 (09:14:22), batch 33 0e2a2cd (09:37:18), batch 40 1113497 (15:05:15), batch 45 440f679 (19:25:56). The first run of each batch follows its
 >   freeze in the runner logs.
 > - **Batch 40 deviation (disclosed in `prereg/b40_RESULTS.md`):** its jobs ran at later commits of the research
 >   repository: 5 jobs at the freeze commit and 75 at 7 later descendant commits, and the commits differ between
@@ -29,12 +39,16 @@ red-team pass on the changed sections and the responses are in `reviews/redteam_
 >   differences between paired arms harmless. The founder specimen is a local, unversioned archive file; it is
 >   the one shipped here and used in batch 33, but its identity on the run host was not recorded. The research
 >   repository is not public, so readers cannot check the diff themselves.
+> - **Batch 45 deviation (disclosed in `prereg/b45_RESULTS.md`):** the same kind. 2 jobs ran at the freeze commit
+>   and 78 at 4 later descendant commits, listed per arm. All 80 ran on nucbox; the planned PIT share was dropped by
+>   the host's game guard (same j2 amd class). `git diff` is empty for every module j2b14 imports, the
+>   scorer and mancheck.
 > - **Exploratory numbers added after red-team reviews** carry the label prefixes R (review 1) and W (review 2). All
->   are post hoc. Batch 40's registered numbers carry the prefix Q.
+>   are post hoc. Batch 40's registered numbers carry the prefix Q, and batch 45's the prefix M.
 > - **Disclosure:** each prereg reports the smoke runs and design iterations made before freezing, and the priors
 >   were written after them.
 > - **Not peer-reviewed.** This is a **small artificial-life simulation**: one world, one drift speed, 10 seeds per
->   cell (30 for the hiding test). Statements about mechanism are hypotheses.
+>   cell in most batches (30 for the hiding test, 20 in batch 45). Statements about mechanism are hypotheses.
 > - **Numbers:** every number is printed by `repro/reproduce_numbers.py` from the shipped run outputs. Bracketed
 >   labels such as [L.contrasts.P-2] are keys of its output. If the text and the script disagree, the script is
 >   right.
@@ -126,6 +140,15 @@ input). We call this the bite teacher.
   [Q.contrasts.P-1]). Hiding with the bite teacher at k = 4 is not supported (P-4 miss, median −0.018
   [−0.037, +0.004] [Q.contrasts.P-4]). So the paper makes no k = 4 vs k = 8 claim for the bite teacher
   [Q.K_CONTRAST]. The bite teacher's benefit is shown at k = 4, and is absent at k = 8 within 100 generations.
+- **Batch 45 (version 3): compensation also occurs with the bite teacher at k = 4** (as in batch 23: erasure,
+  among surviving old agents).
+  - Old agents' effective extrapolation is nearer the drift speed than their gene: +0.110 [+0.106, +0.113], 20/20
+    seeds [M.tests.P-2]. Learning removes 86% of the gene's deviation [M.reported.comp_share.sd4v_lrngB]; this is not
+    a ranking of the teachers (§6.2).
+  - The heavy tail of effective s is now characterised. Fewer than 1.5% of old agents sit at a clamp bound, but with
+    the privileged teacher they sit at the upper bound s = 2 and account for about half of the residual deviation
+    (post hoc). The mean per-row 99th percentile of |se − 0.25| is 0.25–0.32 with the bite teacher and 0.80 with the
+    privileged teacher [M.reported.tail_clamp.*, M.reported.tail_p99.*, Z.clamp_floor_share.*] (§6.2).
 
 ## 1. Question
 
@@ -420,8 +443,8 @@ Values: [B.cells.*, B.gap_share.*]. Gap-share CIs: bite learner 72% [70%, 74%]; 
     inconclusive result (§4).
   - The effect is modest. The mean is +0.015 [−0.003, +0.031] (not registered; its CI includes 0)
     [B.contrasts.P-1, W.hiding_mean].
-  - Hiding with the bite teacher was tested in batch 40 and is not supported (§6.1). Compensation has not been
-    tested with the bite teacher.
+  - Hiding with the bite teacher was tested in batch 40 and is not supported (§6.1). Compensation with the bite
+    teacher is shown in batch 45 (§6.2).
 
 ### 6.1 Batch 40 (version 2): the bite teacher at delay 8 does not detectably help within 100 generations (pre-registered; every prediction missed)
 
@@ -445,23 +468,84 @@ At k = 4, batch 40's genetic + bite-learning arm is less ill than batch 33's gen
 lower in 30/30 [V.k4_ill_bite, Q.cells.ill.sd4v_lrngB, Q.cells.ill.sd4v]; reported in the prereg as not a new
 test), which shows the bite teacher working in the batch 40 code.
 
+### 6.2 Batch 45 (version 3): compensation with the bite teacher, and the heavy tail of effective s (pre-registered; every prediction HIT)
+
+`prereg/b45_bite_compensation.md` (frozen 440f679, before any run; nucbox; 20 fresh seeds per arm; 80 runs
+[C.runs], none extinct [M.extinct.*]; gate passed [M.mancheck]).
+- **Launcher:** `j2b14.py` = j2b13 plus four old-agent columns:
+  - the share of old agents at a clamp bound;
+  - the median, 90th and 99th percentiles of |se − 0.25|.
+
+  The existing columns and diag.csv were byte-identical to j2b13's in a 600-step check.
+- **Arms (k = 4):** gene only, bite learning only (lrnB), gene + bite learning (lrngB) and gene + privileged
+  learning (lrng).
+- **Readouts:** as batch 23, among old agents (age ≥ 200 steps).
+
+| ID | Prediction | Result [95% CI], seeds > 0 | Prior | Verdict |
+|---|---|---|---|---|
+| **P-1 (primary)** | corr(s0, d) among old agents (lrngB) < 0 | −0.861 [−0.881, −0.842], 0/20 [M.tests.P-1] | 0.85 | HIT |
+| **P-2 (primary)** | s0_dev_old − se_dev_old (lrngB) > 0: effective s nearer the drift speed than the gene | +0.110 [+0.106, +0.113], 20/20 [M.tests.P-2] | 0.65 | HIT |
+| P-3 | illness: lrngB − lrnB, CI upper < 0.015 | +0.0075 [+0.0045, +0.0106], 16/20 [M.tests.P-3] | 0.60 | HIT |
+| P-4 | P-2 with the privileged teacher (replicates batch 23) | +0.146 [+0.140, +0.151], 20/20 [M.tests.P-4] | 0.90 | HIT |
+
+| | bite learning only | gene + bite learning | gene + privileged learning |
+|---|---|---|---|
+| illness [M.ill.*] | 0.201 | 0.209 | 0.180 |
+| corr − corr_null [M.reported.corr_minus_null.*] | – (gene fixed) | +0.030 | +0.016 |
+| share of the gene's deviation removed [M.reported.comp_share.*] | – (gene fixed at 0; learning closes 0.955 of the distance to the drift speed) | 0.860 | 0.809 |
+| old agents' mean \|s0 − 0.25\| / mean \|se − 0.25\| (post hoc) [Z.dev.*] | 0.250 / 0.011 | 0.127 / 0.018 | 0.180 / 0.034 |
+| old agents at a clamp bound [M.reported.tail_clamp.*] | 0.50% | 0.43% | 1.32% |
+| \|se − 0.25\|: median / p90 / p99 (means over late log rows of per-row quantiles) [M.reported.tail_p50.*, M.reported.tail_p90.*, M.reported.tail_p99.*] | 0.000 / 0.001 / 0.247 | 0.000 / 0.027 / 0.318 | 0.000 / 0.010 / 0.804 |
+
+- **Compensation occurs with the bite teacher, in the prereg's sense** (old agents' effective s nearer the drift
+  speed than their gene).
+  - As for batch 23 (§4), P-2 confirms that bite learning works on old agents whatever their gene. The lrnB arm
+    shows why it was close to implied: with the gene fixed at 0, bite learning alone brings old agents from 0.25 to
+    0.011 of the drift speed [Z.dev.sd4v_lrnB.se_dev].
+  - With P-1 at its by-construction value (corr − corr_null +0.03; §4), this is erasure-type compensation among
+    surviving old agents, not a graded match to each gene error.
+  - "Shown with the privileged teacher only" (version 2, §7) no longer applies to compensation in this sense.
+- **The two teachers' figures are not a ranking.**
+  - The absolute gap is smaller with the bite teacher, −0.037 [−0.043, −0.030] [M.reported.dev_gap lrngB-lrng],
+    because its genes deviate less to start with (0.127 vs 0.180).
+  - The share removed is higher (86% vs 81%), because its old agents' residual deviation is about half the
+    privileged arm's: 0.018 vs 0.034, paired −0.016 [−0.020, −0.014], post hoc [Z.resid_lrngB_minus_lrng]. Much of
+    the privileged residual is its clamp tail (below).
+  - The bite arm is the more ill of the two (0.209 vs 0.180).
+- **The gene's spread costs little with bite learning present** (P-3). The gene + bite arm is 0.0075 more ill than
+  bite learning alone.
+- **The heavy tail (review 1's request), described:**
+  - The median old agent sits at the drift speed to within 0.001 with every teacher.
+  - Fewer than 1.5% are at a clamp bound. Their weight is larger than that share suggests. Each is at least 1.25
+    from the drift speed, so they account for at least 48% of the privileged arm's mean residual deviation, 30%
+    with gene + bite learning and 56% with bite learning only [Z.clamp_floor_share.*] (post hoc).
+  - With the privileged teacher, the clamped agents are at the upper bound s = 2: runaway learners, as review 1
+    suspected. Its late learning rate is 0.082, against 0.015 with the bite teacher (§6).
+  - At the 99th percentile (the mean over late log rows of each row's p99) the tail is widest with the privileged
+    teacher: 0.80, against 0.25–0.32 with the bite teacher. That mean is over a bimodal distribution: across rows,
+    the privileged arm's p99 has a median of 0.62 and an upper quartile of 1.74 [Z.p99_rows.*].
+  - At the 90th percentile the order reverses (0.027 bite + gene vs 0.010 privileged).
+  - The old agents' spread of effective s is narrower with the bite teacher (SD 0.087 vs 0.179 [Z.dev.*]). This
+    fits §6's age-structure reading of the bite learner's wide all-agent spread.
+  - No claim is made beyond these descriptions.
+
 ## 7. Limitations
 
 - **One world.** One drift speed, two learning rules and one clamp on the learning rate. The batch 19 prereg reports
   that an earlier rule, taught from food at the agent's own cell, failed.
 - **Batches 19, 23 and 32 use a privileged teacher.** The quality map drifts with the field and is never depleted.
   - Batch 33's bite teacher shows that learning lowers illness without it (72% vs 91% of the gap).
-  - Compensation, hiding and the k = 8 result are shown only with the privileged teacher. With the bite teacher,
-    batch 40 found no detectable benefit at k = 8, and hiding was not supported at k = 4 (§6.1).
+  - Hiding and the k = 8 result are shown only with the privileged teacher. With the bite teacher, batch 40 found
+    no detectable benefit at k = 8, and hiding was not supported at k = 4 (§6.1).
+  - Compensation is shown with both teachers at k = 4 (batches 23 and 45, §6.2).
 - **The horizon is 100 generations.**
   - The gene comparisons are made at that horizon, from founders at 0. The sign of P-3 depends on it: in every
     seed where the low-mutation gene reached the drift speed, it beat the bite learner.
   - A gene started calibrated does about as well as the learner (paper 5 v2).
   - The neutral-lr reference is not at equilibrium at 100 generations, so P-4's sign is horizon-dependent too.
-- **The compensation statistic is fixed by construction** (§4). The informative results are the residual cost and
-  hiding.
-- **Not done.** Review 1 asked for the heavy tail of effective s among old agents (the share at the clamp) to be
-  characterised. That was not done.
+- **The compensation statistics confirm the manipulation rather than discover a graded match** (§4, §6.2). The
+  correlation is fixed by construction, and the deviation gap (P-3 of batch 23, P-2 of batch 45) follows once
+  learning works, among surviving old agents. The informative results are the residual cost and hiding.
 - **Seeds.** Most cells have n = 10.
 - **Hosts.** All runs come from one determinism class (j2 amd, two hosts). The registered cross-host checks are
   byte-identical, including the learning code.
@@ -480,13 +564,16 @@ test), which shows the bite teacher working in the batch 40 code.
 - **`repro/sim/`:**
   - the simulators `sim2_b6.py` and `sim2_b7.py` (batch 33);
   - the launchers `j2b9.py` (batch 19), `j2b10.py` (batch 23), `j2b11.py` (batch 32), `j2b12.py` (batch 33,
-    on `sim2_b7.py`) and `j2b13.py` (batch 40: j2b12 plus five arms);
+    on `sim2_b7.py`), `j2b13.py` (batch 40: j2b12 plus five arms) and `j2b14.py` (batch 45: j2b13 plus four
+    old-agent tail columns);
   - their dependencies, and the founder archive.
   - The simulator needs torch. The shipped files reproduce the research repository's output byte for byte (checked
     on one 400-step run of j2b9 and one of j2b12's bite-teacher arm). `j2b13.py` matches its registered hash, but
-    was not separately re-run for a byte-for-byte check.
+    was not separately re-run for a byte-for-byte check. The same holds for `j2b14.py`; its 600-step identity check
+    against j2b13 (batch 45 prereg) is not shipped.
 - **`repro/`:**
-  - the frozen scorers `b19_score.py`, `b23_score.py`, `b32_score.py`, `b33_score.py` and `b40_score.py`;
+  - the frozen scorers `b19_score.py`, `b23_score.py`, `b32_score.py`, `b33_score.py`, `b40_score.py` and
+    `b45_score.py`;
   - `mancheck.py` and `readout_guard.py`;
   - `reproduce_numbers.py` (numpy only) and its output `numbers.txt`.
 - **`repro/runs/j2live/`:** every scored run's `log.csv`, `diag.csv` and `config.json`.

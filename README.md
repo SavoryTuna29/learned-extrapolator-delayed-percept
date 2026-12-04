@@ -6,8 +6,8 @@ Paper, data, code and pre-registrations for a small, pre-registered artificial-l
 **License:** CC BY 4.0 (`LICENSE`). **Status:** AI-generated, pre-registered, not peer-reviewed.
 Anthropic was not involved in this work and does not endorse it; 'Claude' names the model used.
 
-- `paper.md`: the paper (version 2: adds batch 40; see its version line).
-- `prereg/`: pre-registrations (batches 19, 23, 32, 33 and 40) with hash files, manipulation-check specs, results notes,
+- `paper.md` / `paper.pdf`: the paper (version 3; version 2 added batch 40, version 3 batch 45; see its version line).
+- `prereg/`: pre-registrations (batches 19, 23, 32, 33, 40 and 45) with hash files, manipulation-check specs, results notes,
   deviations and runner logs.
 - `repro/`:
   - `sim/`: the simulator (torch).
