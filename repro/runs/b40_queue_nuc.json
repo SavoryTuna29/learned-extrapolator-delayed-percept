@@ -1,0 +1,2162 @@
+[
+ {
+  "out": "sd8v_b40s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_b40s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v",
+   "--tag",
+   "_b40s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrnB_b40s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrnB",
+   "--tag",
+   "_b40s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_lrngB_b40s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_lrngB",
+   "--tag",
+   "_b40s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_f0_b40s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_f0",
+   "--tag",
+   "_b40s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd8v_fv_b40s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd8v_fv",
+   "--tag",
+   "_b40s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s00",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s00",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s01",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s01",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s02",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s02",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s03",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s03",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s04",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s04",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s05",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s05",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s06",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s06",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s07",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s07",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s08",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s08",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s09",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s09",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s10",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s10",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s11",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s11",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s12",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s12",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s13",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s13",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s14",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s14",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s15",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s15",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s16",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s16",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s17",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s17",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s18",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s18",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s19",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s19",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s20",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s20",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s21",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s21",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s22",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s22",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s23",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s23",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s24",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s24",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s25",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s25",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s26",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s26",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s27",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s27",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s28",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s28",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ },
+ {
+  "out": "sd4v_lrngB_b33s29",
+  "script": "j2b13.py",
+  "kind": "cpu",
+  "ram": 2.6,
+  "args": [
+   "--arm",
+   "sd4v_lrngB",
+   "--tag",
+   "_b33s29",
+   "--worlds",
+   "1",
+   "--cost-h",
+   "1",
+   "--diag",
+   "1",
+   "--no-end-dump",
+   "1",
+   "--gens",
+   "100",
+   "--steps",
+   "40000"
+  ],
+  "hosts": [
+   "nucbox"
+  ]
+ }
+]

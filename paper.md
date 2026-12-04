@@ -1,22 +1,36 @@
-# In a model of evolving foragers with a delayed percept, a learned extrapolator evolves even when it is taught only by what the agent bites, and removes most of the delay's cost: pre-registered tests
+# In a model of evolving foragers with a delayed percept, a learned extrapolator evolves even when it is taught only by what the agent bites, and removes most of the cost of a 4-step delay (but not of an 8-step one): pre-registered tests
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, data and code)
-**Version:** draft 4, 2026-12-03 (batch 33 added; revised after red-team reviews 1 and 2; responses in `reviews/`)
+**Version:** 2, 2026-12-03. Version 1 (published 2026-12-03) was draft 4. Version 2 adds batch 40 (§6.1): the bite
+teacher at delay 8, and the bite teacher's hiding test at delay 4. Every prediction missed. No version 1 result
+changed. Updated for version 2: the title (now limited to the 4-step delay), the provenance box, the abstract's
+batch 33 paragraph and its Reading bullets, §2 (model and arm table), §5's last bullet, §6's last bullet, the new
+§6.1, §7, §9 and the README. Post hoc numbers added after the version 2 red-team pass carry the prefix V. The
+red-team pass on the changed sections and the responses are in `reviews/redteam_v2_*`.
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
-> - **Four pre-registered batches,** each frozen and hashed before any of its scored runs:
+> - **Five pre-registered batches,** each frozen and hashed before any of its scored runs:
 >   - batch 19: the main test, with a privileged teacher;
 >   - batch 23: individual compensation and population-level hiding, at delay 4;
 >   - batch 32: the same at delay 8;
 >   - batch 33: a learner taught only by what it bites, a neutral-lr control, a low-mutation gene, and a powered
->     hiding test.
+>     hiding test;
+>   - batch 40 (version 2): the bite teacher at delay 8, and a genetic + bite-learning arm at delay 4.
 > - **A registered manipulation check** (`repro/mancheck.py`) gated every batch.
 > - **Freeze commits** (authors' research repository, not public; PIT clock, 2026-12-03): batch 19 d234290
->   (04:12:10), batch 23 6d8e301 (07:06:16), batch 32 da0e9e6 (09:14:22), batch 33 0e2a2cd (09:37:18). The first run of each batch follows its
+>   (04:12:10), batch 23 6d8e301 (07:06:16), batch 32 da0e9e6 (09:14:22), batch 33 0e2a2cd (09:37:18), batch 40 1113497 (15:05:15). The first run of each batch follows its
 >   freeze in the runner logs.
+> - **Batch 40 deviation (disclosed in `prereg/b40_RESULTS.md`):** its jobs ran at later commits of the research
+>   repository: 5 jobs at the freeze commit and 75 at 7 later descendant commits, and the commits differ between
+>   arms (`prereg/b40_RESULTS.md` lists them). `git diff` from the freeze commit is empty, at every run commit, for
+>   every module the launcher imports (j2b13, j2b12, sim2_b7, sim2, sim, expR, f1_crossing, cfg_guard, r9_arena,
+>   archive, h2h_posctl, tournament), the scorer, readout_guard and mancheck. That is what makes the commit
+>   differences between paired arms harmless. The founder specimen is a local, unversioned archive file; it is
+>   the one shipped here and used in batch 33, but its identity on the run host was not recorded. The research
+>   repository is not public, so readers cannot check the diff themselves.
 > - **Exploratory numbers added after red-team reviews** carry the label prefixes R (review 1) and W (review 2). All
->   are post hoc.
+>   are post hoc. Batch 40's registered numbers carry the prefix Q.
 > - **Disclosure:** each prereg reports the smoke runs and design iterations made before freezing, and the priors
 >   were written after them.
 > - **Not peer-reviewed.** This is a **small artificial-life simulation**: one world, one drift speed, 10 seeds per
@@ -73,7 +87,7 @@ quality-map teacher, so the caveat above applies):
 - The gene's spread is **half as large** with learning: 0.25 vs 0.54, a difference of −0.28 [−0.33, −0.24], 0/10
   seeds positive [G.contrasts.P-3]. This is the opposite of hiding.
 
-**Batch 33 (pre-registered) removes the privileged teacher; it carries the paper's headline.** The learner is
+**Batch 33 (pre-registered; delay k = 4) removes the privileged teacher; it carries the paper's headline.** The learner is
 taught only by what the agent bites: the visible type sign of the plant it bit, a sense the agent has (its last-bite
 input). We call this the bite teacher.
 - **It closes 72% of the delay gap:** illness 0.201 vs 0.299 with no extrapolation [B.cells.ill.sd4v_lrnB,
@@ -102,12 +116,16 @@ input). We call this the bite teacher.
 
 **Reading.**
 - In this model, a learner taught only by what the agent bites evolves from founders that cannot learn and removes
-  most of the cost of a sensory delay.
+  most of the cost of a 4-step sensory delay. At 8 steps it removed almost none (§6.1).
 - Within 100 generations it does better on average than a low-mutation gene starting from the same place. Where
   that gene does take off, the gene does better.
 - With the privileged teacher, learning makes the gene irrelevant to how old agents behave. It lets a little
   genetic variation accumulate at delay 4 (a modest hiding effect), and does the opposite at delay 8.
-- Compensation and hiding have not yet been tested with the bite teacher.
+- **Batch 40 (version 2) tested the bite teacher at delay 8, and found no detectable effect.** Bite learning did not lower
+  illness at k = 8 (0.298 vs 0.299 with no extrapolation [Q.cells.ill.sd8v_lrnB, Q.cells.ill.sd8v_f0]; P-1 miss
+  [Q.contrasts.P-1]). Hiding with the bite teacher at k = 4 is not supported (P-4 miss, median −0.018
+  [−0.037, +0.004] [Q.contrasts.P-4]). So the paper makes no k = 4 vs k = 8 claim for the bite teacher
+  [Q.K_CONTRAST]. The bite teacher's benefit is shown at k = 4, and is absent at k = 8 within 100 generations.
 
 ## 1. Question
 
@@ -134,9 +152,10 @@ convergence.
 ## 2. Model (`repro/sim/`)
 
 The world and agents are those of paper 5 (`sim2_b6.py`, launchers `j2b9.py`, `j2b10.py` and `j2b11.py`; batch 33 uses
-`sim2_b7.py` and `j2b12.py`).
+`sim2_b7.py` and `j2b12.py`; batch 40 uses `sim2_b7.py` and `j2b13.py`).
 - **The world:** agents forage on a plant field that drifts by one cell every 4 steps (0.25 cells per step). The
-  food percept is delayed by k steps (k = 4 in batches 19, 23 and 33; k = 8 in batch 32).
+  food percept is delayed by k steps (k = 4 in batches 19, 23 and 33; k = 8 in batch 32; k = 8 and k = 4 in
+  batch 40).
 - **The extrapolation gene s0:** an agent samples its delayed percept at x − s·k, so s = 0.25 exactly cancels the
   drift. In paper 5, s was a single inherited gene.
 - **The learned offset d:** here the agent's effective extrapolation is se = clamp(s0 + d, −1, 2), where d starts
@@ -177,6 +196,9 @@ The world and agents are those of paper 5 (`sim2_b6.py`, launchers `j2b9.py`, `j
 | sd8v, sd8v_lrn, sd8v_lrng | the same at delay k = 8 (batch 32) |
 | sd4v_lrnB | learned only, taught by the bite teacher (batch 33) |
 | sd4v_lrnull | lr gene mutating, learning switched off (neutral-lr reference; batch 33) |
+| sd8v_lrnB / sd8v_lrngB | bite teacher at k = 8: learned only / learned + genetic (batch 40) |
+| sd4v_lrngB | bite teacher at k = 4, learned + genetic (batch 40; paired with batch 33's sd4v) |
+| sd8v_f0 / sd8v_fv | s fixed at 0 / 0.25 at k = 8 (batch 40) |
 | sd4v_m01 | genetic s only, mutation SD 0.01, founders 0 (batch 33) |
 
 ## 3. Batch 19: learning evolves and beats the gene (pre-registered)
@@ -322,8 +344,9 @@ Values: [G.cells.*]. 30 runs, none extinct [G.extinct.*]. Gate passed [G.manchec
   supports a modest widening (§6). At k = 8 it is clearly reversed.
   - Both batches use the privileged quality-map teacher (§2).
   - We therefore do not claim a k = 4 vs k = 8 contrast for learning in general.
-  - Whether it holds with a teacher the agent can actually sense is untested. The bite teacher works at k = 4
-    (§6), but it was not run at k = 8.
+  - With a teacher the agent can actually sense, batch 40 found no detectable benefit of bite learning at k = 8
+    and did not support hiding at k = 4 (§6.1), so the paper makes no k-contrast claim for the bite teacher
+    either.
 
 ## 6. Batch 33: a learner taught only by what it bites (pre-registered; the headline)
 
@@ -397,8 +420,30 @@ Values: [B.cells.*, B.gap_share.*]. Gap-share CIs: bite learner 72% [70%, 74%]; 
     inconclusive result (§4).
   - The effect is modest. The mean is +0.015 [−0.003, +0.031] (not registered; its CI includes 0)
     [B.contrasts.P-1, W.hiding_mean].
-  - Hiding and compensation have not been tested with the bite teacher. Batch 40 (pre-registered, frozen; in a
-    later version) runs a genetic + bite-learning arm at k = 4 and k = 8.
+  - Hiding with the bite teacher was tested in batch 40 and is not supported (§6.1). Compensation has not been
+    tested with the bite teacher.
+
+### 6.1 Batch 40 (version 2): the bite teacher at delay 8 does not detectably help within 100 generations (pre-registered; every prediction missed)
+
+`prereg/b40_k8_bite.md` (frozen 1113497, before any run; nucbox; 50 runs on fresh seeds at k = 8 plus 30 genetic +
+bite-learning runs at k = 4, paired with batch 33's sd4v on the same tags [C.runs, C.runs_b40_k4]; gate passed
+[Q.mancheck]; none extinct [Q.extinct.*]). The bite teacher does not help at k = 8: bite learning alone leaves
+illness where no extrapolation leaves it (0.298 vs 0.299; P-1 +0.0006 [−0.0004, +0.0016], 4/10 seeds
+[Q.contrasts.P-1]), closing 0.4% of the gap the s = 0.25 control closes [Q.gap_share_k8.sd8v_lrnB], and adding
+bite learning to the gene lowers illness by only +0.0021 [−0.0003, +0.0045], 7/10 seeds (P-3, a borderline miss
+[Q.contrasts.P-3]). Learning did not detectably
+concentrate the gene at k = 8 (P-2 −0.057 [−0.120, +0.007] [Q.contrasts.P-2]), and with the bite teacher at k = 4
+the gene's spread was, if anything, narrower under learning, not wider (P-4 median −0.018 [−0.037, +0.004], 11/30
+seeds [Q.contrasts.P-4]; the unregistered mean, −0.021 [−0.038, −0.007], post hoc [V.hiding_mean_bite], points
+the same way, and is not read as reversed hiding). Under the rule fixed before the runs, the paper therefore makes no k = 4 vs k = 8 claim
+for the bite teacher [Q.K_CONTRAST], and the hiding found with the privileged teacher (§6, P-1) is not supported
+with the bite teacher. At k = 8, within 100 generations, neither bite learning nor the gene closes much of the gap
+(gene 3% [Q.gap_share_k8.sd8v]). Batch 32's privileged learners were clearly less ill (§5: 0.264 learned only,
+0.236 learned + genetic, against the gene's 0.293). Against batch 40's controls this is about 26% and 46% of the
+gap (post hoc and cross-batch: different seeds and batches [V.k8_priv_vs_ctrl.*]).
+At k = 4, batch 40's genetic + bite-learning arm is less ill than batch 33's gene on the same tags (0.206 vs 0.248,
+lower in 30/30 [V.k4_ill_bite, Q.cells.ill.sd4v_lrngB, Q.cells.ill.sd4v]; reported in the prereg as not a new
+test), which shows the bite teacher working in the batch 40 code.
 
 ## 7. Limitations
 
@@ -406,7 +451,8 @@ Values: [B.cells.*, B.gap_share.*]. Gap-share CIs: bite learner 72% [70%, 74%]; 
   that an earlier rule, taught from food at the agent's own cell, failed.
 - **Batches 19, 23 and 32 use a privileged teacher.** The quality map drifts with the field and is never depleted.
   - Batch 33's bite teacher shows that learning lowers illness without it (72% vs 91% of the gap).
-  - Compensation, hiding and the k = 8 result are shown only with the privileged teacher.
+  - Compensation, hiding and the k = 8 result are shown only with the privileged teacher. With the bite teacher,
+    batch 40 found no detectable benefit at k = 8, and hiding was not supported at k = 4 (§6.1).
 - **The horizon is 100 generations.**
   - The gene comparisons are made at that horizon, from founders at 0. The sign of P-3 depends on it: in every
     seed where the low-mutation gene reached the drift speed, it beat the bite learner.
@@ -433,13 +479,14 @@ Values: [B.cells.*, B.gap_share.*]. Gap-share CIs: bite learner 72% [70%, 74%]; 
 
 - **`repro/sim/`:**
   - the simulators `sim2_b6.py` and `sim2_b7.py` (batch 33);
-  - the launchers `j2b9.py` (batch 19), `j2b10.py` (batch 23), `j2b11.py` (batch 32) and `j2b12.py` (batch 33,
-    on `sim2_b7.py`);
+  - the launchers `j2b9.py` (batch 19), `j2b10.py` (batch 23), `j2b11.py` (batch 32), `j2b12.py` (batch 33,
+    on `sim2_b7.py`) and `j2b13.py` (batch 40: j2b12 plus five arms);
   - their dependencies, and the founder archive.
   - The simulator needs torch. The shipped files reproduce the research repository's output byte for byte (checked
-    on one 400-step run of j2b9 and one of j2b12's bite-teacher arm).
+    on one 400-step run of j2b9 and one of j2b12's bite-teacher arm). `j2b13.py` matches its registered hash, but
+    was not separately re-run for a byte-for-byte check.
 - **`repro/`:**
-  - the frozen scorers `b19_score.py`, `b23_score.py`, `b32_score.py` and `b33_score.py`;
+  - the frozen scorers `b19_score.py`, `b23_score.py`, `b32_score.py`, `b33_score.py` and `b40_score.py`;
   - `mancheck.py` and `readout_guard.py`;
   - `reproduce_numbers.py` (numpy only) and its output `numbers.txt`.
 - **`repro/runs/j2live/`:** every scored run's `log.csv`, `diag.csv` and `config.json`.

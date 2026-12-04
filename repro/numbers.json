@@ -111,6 +111,26 @@
   "matches_registered": true,
   "match": "raw"
  },
+ "C.sha.b40_score.py.b40_k8_bite": {
+  "matches_registered": true,
+  "match": "raw"
+ },
+ "C.sha.j2b13.py.b40_k8_bite": {
+  "matches_registered": true,
+  "match": "raw"
+ },
+ "C.sha.mancheck_b40.json.b40_k8_bite": {
+  "matches_registered": true,
+  "match": "raw"
+ },
+ "C.sha.b40_queue_nuc.json.b40_k8_bite": {
+  "matches_registered": true,
+  "match": "raw"
+ },
+ "C.sha.b40_k8_bite.md.b40_k8_bite": {
+  "matches_registered": true,
+  "match": "raw"
+ },
  "L.mancheck": {
   "passed": true,
   "lines": [
@@ -411,6 +431,93 @@
  "B.extinct.sd4v_fv": 0,
  "B.xhost_identical.sd4v_lrn_b19s7_nucchk": true,
  "B.xhost_identical.sd4v_lrnB_b33s00_pitchk": true,
+ "Q.mancheck": {
+  "passed": true,
+  "lines": [
+   "PASS sd8v vs sd8v_lrngB: 10 paired runs, byte-identical: 0 (allowed 0%) ",
+   "PASS sd8v_lrnB vs sd8v_f0: 10 paired runs, byte-identical: 0 (allowed 0%) ",
+   "PASS sd8v_lrnB vs sd8v_lrngB: 10 paired runs, byte-identical: 0 (allowed 0%) ",
+   "PASS sd8v_f0 vs sd8v_fv: 10 paired runs, byte-identical: 0 (allowed 0%) ",
+   "PASS sd4v vs sd4v_lrngB: 30 paired runs, byte-identical: 0 (allowed 0%) ",
+   "MANIPULATION CHECK PASSED"
+  ]
+ },
+ "Q.verdicts.P-1": "miss",
+ "Q.verdicts.P-2": "miss",
+ "Q.verdicts.P-3": "miss",
+ "Q.verdicts.P-4": "miss",
+ "Q.K_CONTRAST": "no claim",
+ "Q.contrasts.P-1": {
+  "mean": 0.0005890524118567553,
+  "ci": [
+   -0.00038885311326651903,
+   0.0016332948164087223
+  ],
+  "n": 10,
+  "pos": 4
+ },
+ "Q.contrasts.P-2": {
+  "mean": -0.057324936341890065,
+  "ci": [
+   -0.11987844777180927,
+   0.006548173857695863
+  ],
+  "n": 10,
+  "pos": 4
+ },
+ "Q.contrasts.P-3": {
+  "mean": 0.0020943524559915274,
+  "ci": [
+   -0.0002928774584073887,
+   0.004511842530999668
+  ],
+  "n": 10,
+  "pos": 7
+ },
+ "Q.contrasts.P-4": {
+  "median": -0.017686140916387025,
+  "ci": [
+   -0.036560354222830924,
+   0.0035207257120375424
+  ],
+  "n": 30,
+  "pos": 11,
+  "mean": -0.021490727548634726
+ },
+ "Q.cells.ill.sd4v": 0.24829868066569152,
+ "Q.cells.ill.sd4v_lrngB": 0.2062853286791953,
+ "Q.cells.ill.sd8v": 0.2945320509584634,
+ "Q.cells.ill.sd8v_lrnB": 0.29837706760662275,
+ "Q.cells.ill.sd8v_lrngB": 0.292437698502472,
+ "Q.cells.ill.sd8v_f0": 0.2989661200184795,
+ "Q.cells.ill.sd8v_fv": 0.16220774201922272,
+ "Q.cells.s_sd_late.sd4v": 0.24571770370279428,
+ "Q.cells.s_sd_late.sd4v_lrngB": 0.22422697615415954,
+ "Q.cells.s_sd_late.sd8v": 0.5917612395225427,
+ "Q.cells.s_sd_late.sd8v_lrnB": 0.0,
+ "Q.cells.s_sd_late.sd8v_lrngB": 0.5344363031806527,
+ "Q.cells.s_sd_late.sd8v_f0": 0.0,
+ "Q.cells.s_sd_late.sd8v_fv": 0.0,
+ "Q.cells.lr_late.sd4v_lrngB": 0.014548886218854548,
+ "Q.cells.lr_late.sd8v_lrnB": 0.026993251474098312,
+ "Q.cells.lr_late.sd8v_lrngB": 0.015835837616365367,
+ "Q.cells.s_end.sd4v": 0.2597880348563194,
+ "Q.cells.s_end.sd4v_lrngB": 0.24920774350563685,
+ "Q.cells.s_end.sd8v": 0.22438472770154477,
+ "Q.cells.s_end.sd8v_lrnB": 0.0,
+ "Q.cells.s_end.sd8v_lrngB": 0.12475611753761769,
+ "Q.cells.s_end.sd8v_f0": 0.0,
+ "Q.cells.s_end.sd8v_fv": 0.25,
+ "Q.gap_share_k8.sd8v": 0.032422650260155804,
+ "Q.gap_share_k8.sd8v_lrnB": 0.004307249182642039,
+ "Q.gap_share_k8.sd8v_lrngB": 0.04773690366555093,
+ "Q.extinct.sd4v": 0,
+ "Q.extinct.sd4v_lrngB": 0,
+ "Q.extinct.sd8v": 0,
+ "Q.extinct.sd8v_lrnB": 0,
+ "Q.extinct.sd8v_lrngB": 0,
+ "Q.extinct.sd8v_f0": 0,
+ "Q.extinct.sd8v_fv": 0,
  "R.hiding.b23.per_seed": [
   0.021,
   0.061,
@@ -629,11 +736,35 @@
  },
  "W.se_sd_late.sd4v_lrnB": 0.37941417583698495,
  "W.se_sd_late.sd4v_lrn": 0.12568009507558858,
+ "V.hiding_mean_bite": {
+  "mean": -0.021490727548634726,
+  "ci": [
+   -0.03773483036920481,
+   -0.006910636814530662
+  ]
+ },
+ "V.k4_ill_bite": {
+  "mean": -0.04201335198649618,
+  "ci": [
+   -0.04576419789371614,
+   -0.03835276567499075
+  ],
+  "lower_in": 30,
+  "n": 30
+ },
+ "V.k8_priv_vs_ctrl.sd8v.ill": 0.29309420120127616,
+ "V.k8_priv_vs_ctrl.sd8v.gap_share": 0.0429364467691716,
+ "V.k8_priv_vs_ctrl.sd8v_lrn.ill": 0.26368970759835486,
+ "V.k8_priv_vs_ctrl.sd8v_lrn.gap_share": 0.25794699334849047,
+ "V.k8_priv_vs_ctrl.sd8v_lrng.ill": 0.23563698470282318,
+ "V.k8_priv_vs_ctrl.sd8v_lrng.gap_share": 0.4630731677440667,
  "C.b19_xhost_identical": true,
  "C.runs": {
   "b19": 60,
   "b23": 30,
   "b32": 30,
-  "b33": 120
- }
+  "b33": 120,
+  "b40": 50
+ },
+ "C.runs_b40_k4": 30
 }
